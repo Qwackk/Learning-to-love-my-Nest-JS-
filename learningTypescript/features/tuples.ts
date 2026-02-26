@@ -1,0 +1,1 @@
+const pepsi: [string, boolean, number] = ['brown', true, 40];
